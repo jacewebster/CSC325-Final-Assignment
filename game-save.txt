@@ -1,0 +1,3 @@
+casts=0
+fishCaught=0
+gamblesWon=0
